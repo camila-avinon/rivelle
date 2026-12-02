@@ -1,7 +1,7 @@
 const navigationLinks = [
+  { label: "Estudio", href: "#estudio" },
   { label: "Servicios", href: "#servicios" },
   { label: "Proyectos", href: "#proyectos" },
-  { label: "Estudio", href: "#estudio" },
   { label: "Contacto", href: "#contacto" },
 ];
 
