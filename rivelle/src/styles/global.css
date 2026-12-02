@@ -1090,3 +1090,89 @@ img {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Interacciones generales */
+.navigation-menu a {
+  transition: color 220ms ease;
+}
+
+.navigation-menu a:not(.navigation-cta) {
+  position: relative;
+}
+
+.navigation-menu a:not(.navigation-cta)::after {
+  position: absolute;
+  right: 0;
+  bottom: -5px;
+  left: 0;
+  height: 1px;
+  background: var(--color-primary);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms ease;
+}
+
+.navigation-menu a:not(.navigation-cta):hover::after {
+  transform: scaleX(1);
+}
+
+/* Botones con elevación y sombra */
+.button {
+  box-shadow: 0 3px 10px rgba(58, 0, 30, 0.08);
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(58, 0, 30, 0.15);
+}
+
+/* Tarjetas de proyectos */
+.project-card {
+  transition: transform 250ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+.project-visual {
+  box-shadow: 0 4px 16px rgba(58, 0, 30, 0.04);
+  transition:
+    box-shadow 300ms ease,
+    transform 300ms ease;
+}
+
+.project-card:hover .project-visual {
+  box-shadow: 0 14px 32px rgba(58, 0, 30, 0.12);
+}
+
+.project-mockup-content {
+  transition: transform 300ms ease;
+}
+
+.project-card:hover .project-mockup-content {
+  transform: translateY(-4px);
+}
+
+/* Filas de servicios */
+.service-row {
+  transition:
+    padding 250ms ease,
+    background 250ms ease;
+}
+
+.service-row:hover {
+  padding-inline: 12px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+/* Respetar a quienes prefieren movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
