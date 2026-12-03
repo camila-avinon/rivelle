@@ -19,7 +19,7 @@ export default function Approach() {
           <h2>Cada buena idea<br />merece un buen proceso.</h2>
           <p>Un camino colaborativo, claro y pensado para que cada decisión tenga un propósito.</p>
         </div>
-        <div className="process-grid">
+        <div className="process-grid reveal-stagger">
           {processSteps.map((step) => (
             <article className="process-step" key={step.title}>
               <div className="process-icon"><Icon name={step.icon} /></div>
