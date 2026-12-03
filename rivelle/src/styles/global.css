@@ -1528,3 +1528,9 @@ img {
 @media (prefers-reduced-motion: reduce) {
   .demo-stage, .sales-track span { animation: none !important; }
 }
+
+/* Mejoramos el contraste de los textos sobre el fondo bordó. */
+.approach-heading p,
+.process-step p {
+  color: rgba(255, 245, 241, 0.9);
+}
