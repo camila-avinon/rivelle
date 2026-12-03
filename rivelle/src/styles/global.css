@@ -1507,3 +1507,134 @@ img {
 .process-step p {
   color: rgba(255, 245, 241, 0.9);
 }
+
+
+/* --------------------------------------------------
+   RESPONSIVE MOBILE - Ajustes de composición
+   Una columna para las secciones que lo necesitan.
+-------------------------------------------------- */
+
+@media (max-width: 640px) {
+
+  /* ESTUDIO */
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-text-columns {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  /* PROYECTOS SELECCIONADOS */
+  .work-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 35px;
+  }
+
+  .work-heading h2 {
+    margin-top: 18px;
+  }
+
+  .work-heading > p {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .project-card:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .project-visual,
+  .project-visual-data {
+    min-height: 280px;
+  }
+
+  .project-information {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  /* PROCESO DE TRABAJO */
+  .approach-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .approach-heading p {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 48px;
+  }
+
+  .process-step p {
+    max-width: 100%;
+  }
+
+  /* CONTACTO */
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: start;
+  }
+
+  .contact-layout h2 {
+    margin-top: 18px;
+  }
+
+  .contact-aside {
+    padding-bottom: 0;
+  }
+
+  .contact-aside > p {
+    max-width: 100%;
+  }
+
+  /* FOOTER */
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-bottom: 35px;
+  }
+
+  .footer-navigation {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 20px;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Evitamos que elementos internos fuercen
+     un ancho mayor al de la pantalla. */
+  .about-layout,
+  .about-copy,
+  .work-heading,
+  .projects-grid,
+  .project-card,
+  .contact-layout,
+  .contact-layout > *,
+  .footer-main,
+  .footer-main > * {
+    min-width: 0;
+  }
+}
+
