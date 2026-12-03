@@ -982,6 +982,33 @@ img {
 .navigation-menu .navigation-cta {
   border-bottom: 0;
 }
+   /* HERO MOBILE */
+.hero-section {
+  min-height: auto;
+  padding-block: 85px 45px;
+}
+
+.hero-section h1 {
+  margin: 27px 0 30px;
+  font-size: clamp(40px, 10.5vw, 56px);
+  line-height: 1.08;
+}
+
+.hero-bottom {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.hero-description {
+  max-width: 390px;
+  font-size: 14px;
+}
+
+.hero-actions {
+  flex-wrap: wrap;
+  gap: 18px;
+}
 }
 
 /* Respetamos la preferencia del sistema por movimiento reducido. */
