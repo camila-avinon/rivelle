@@ -813,9 +813,11 @@ img {
    10. Ajustes para tablet y pantallas medianas
 -------------------------------------------------- */
 @media (max-width: 900px) {
-  .services-heading {
-    grid-template-columns: 1fr 1.5fr;
+  .solutions-heading {
+    align-items: center;
+    text-align: center;
   }
+}
 
   .services-heading > p {
     grid-column: 2;
@@ -845,249 +847,82 @@ img {
    11. Ajustes para celulares
 -------------------------------------------------- */
 @media (max-width: 640px) {
-  :root {
-    --page-gutter: 23px;
-    --section-space: 86px;
-  }
-
-  .navbar {
-    min-height: 72px;
-  }
-
-  .brand-wordmark {
-    width: 133px;
-  }
-
-  .menu-toggle {
-    display: flex;
-  }
-
-  .menu-toggle.is-open span:first-child {
-    transform: translateY(3.5px) rotate(45deg);
-  }
-
-  .menu-toggle.is-open span:last-child {
-    transform: translateY(-3.5px) rotate(-45deg);
-  }
-
-  .navigation-menu {
-    position: absolute;
-    top: 72px;
-    right: 0;
-    left: 0;
-    display: none;
-    align-items: stretch;
-    flex-direction: column;
-    gap: 0;
-    padding: 14px var(--page-gutter) 24px;
-    border-bottom: 1px solid var(--color-border);
-    background: var(--color-blush);
-  }
-
-  .navigation-menu.is-open {
-    display: flex;
-  }
-
-  .navigation-menu a {
-    padding: 13px 0;
-    border-bottom: 1px solid var(--color-border);
-    font-size: 14px;
-  }
-
-  .navigation-menu .navigation-cta {
-    border-bottom: 0;
-  }
-
-  .hero-section {
-    min-height: auto;
-    padding-block: 105px 34px;
-  }
-
   .hero-section h1 {
-    margin: 27px 0 30px;
-    font-size: clamp(43px, 12vw, 65px);
-    line-height: 1.08;
-  }
-
-  .hero-bottom {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 27px;
-  }
-
-  .hero-description {
-    max-width: 390px;
-    font-size: 14px;
-  }
-
-  .hero-actions {
-    flex-wrap: wrap;
-    gap: 20px;
-  }
-
-  .hero-index {
-    margin-top: 86px;
-  }
-
-  .section-heading h2,
-  .about-copy h2,
-  .approach-heading h2,
-  .contact-layout h2 {
-    font-size: clamp(38px, 10vw, 52px);
-  }
-
-  .about-text-columns {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin-top: 28px;
-  }
-
-  .about-signature {
-    margin-top: 30px;
-  }
-
-  .services-heading {
-    display: block;
-    margin-bottom: 40px;
-  }
-
-  .services-heading h2 {
-    margin-top: 25px;
-  }
-
-  .services-heading > p {
-    margin-top: 15px;
+    max-width: 95%;
   }
 
   .service-row {
-    grid-template-columns: 35px 1fr 30px;
-    gap: 14px;
-    padding: 27px 0;
+    grid-template-columns: 48px 1fr 34px;
+    gap: 12px;
   }
 
-  .service-number {
-    font-size: 22px;
+  .service-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .service-icon svg {
+    width: 23px;
+    height: 23px;
   }
 
   .service-main h3 {
-    font-size: 23px;
-  }
-
-  .service-main > p {
-    font-size: 13px;
-  }
-
-  .service-tags {
-    gap: 6px;
+    font-size: 19px;
   }
 
   .service-tags li {
-    font-size: 8px;
+    font-size: 10px;
   }
 
-  .service-arrow {
-    width: 211px;
-    height: 211px;
+  .demo-stage {
+    min-height: 0;
+    padding: 14px;
   }
 
-  .work-heading {
-    display: block;
-    margin-bottom: 36px;
-  }
-
-  .work-heading > p {
-    margin-top: 18px;
-  }
-
-  .projects-grid {
+  .demo-backend,
+  .demo-data {
     grid-template-columns: 1fr;
-    gap: 38px;
   }
 
-  .project-card:nth-child(3) {
-    grid-column: auto;
+  .demo-web-content {
+    min-height: 255px;
+    padding: 20px;
   }
 
-  .project-visual,
-  .project-visual-data {
-    min-height: 285px;
-    padding: 24px;
+  .demo-plant-art {
+    position: absolute;
+    right: -32px;
+    bottom: 0;
+    width: 150px;
+    opacity: 0.5;
+    transform: scale(0.8);
+    transform-origin: bottom right;
   }
 
-  .project-mockup-content strong {
-    font-size: 42px;
+  .demo-web-copy h3 {
+    font-size: 37px;
   }
 
-  .project-information h3 {
-    font-size: 21px;
+  .demo-response,
+  .demo-report {
+    padding: 20px;
   }
 
-  .project-information p {
-    max-width: 260px;
-    font-size: 11px;
+  .process-icon {
+    width: 42px;
+    height: 42px;
   }
 
-  .approach-heading {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 18px;
-  }
-
-  .approach-heading p {
-    max-width: 340px;
-  }
-
-  .process-grid {
+  .footer-navigation {
     grid-template-columns: 1fr 1fr;
-    gap: 34px 20px;
-    margin-top: 55px;
-  }
-
-  .process-step h3 {
-    margin-top: 17px;
-    font-size: 22px;
-  }
-
-  .process-step p {
-    font-size: 11px;
-  }
-
-  .contact-layout {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .contact-aside > p {
-    font-size: 14px;
-  }
-
-  .footer-main {
-    grid-template-columns: 1fr 1fr;
-    gap: 35px 20px;
-  }
-
-  .footer-brand {
-    grid-column: 1 / -1;
-  }
-
-  .footer-location {
-    grid-column: 1 / -1;
-  }
-
-  .footer-bottom {
-    font-size: 8px;
   }
 }
 
 /* Respetamos la preferencia del sistema por movimiento reducido. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
+  .demo-stage,
+  .sales-track span {
+    animation: none !important;
   }
 }
 
@@ -1291,6 +1126,7 @@ img {
 
 .solutions-heading > div {
   width: 100%;
+  text-align: center;
 }
 
 .solutions-heading h2 {
@@ -1299,6 +1135,7 @@ img {
   font-size: clamp(38px, 5vw, 62px);
   line-height: 1.12;
   letter-spacing: -.045em;
+  text-align: center;
 }
 
 .solutions-heading h2 span {
