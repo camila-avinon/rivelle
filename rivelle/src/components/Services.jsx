@@ -35,7 +35,7 @@ export default function Services() {
           <p>Diseño, desarrollo y tecnología para acompañar cada etapa de un proyecto digital.</p>
         </div>
 
-        <div className="services-list">
+        <div className="services-list reveal-stagger">
           {services.map((service) => (
             <article className="service-row" key={service.id}>
               <div className="service-icon" aria-hidden="true"><Icon name={service.icon} /></div>
