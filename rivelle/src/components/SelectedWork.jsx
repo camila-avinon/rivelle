@@ -46,7 +46,7 @@ export default function SelectedWork() {
           <p>Una selección de conceptos que muestran cómo pensamos y construimos soluciones digitales.</p>
         </div>
 
-        <div className="projects-grid">
+        <div className="projects-grid reveal-stagger">
           {projects.map((project) => (
             <article className="project-card" key={project.id}>
               <div className={project.className}>
