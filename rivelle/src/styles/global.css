@@ -862,6 +862,31 @@ img {
    11. Ajustes para celulares
 -------------------------------------------------- */
 @media (max-width: 640px) {
+   /* JERARQUÍA TIPOGRÁFICA MOBILE */
+
+/* El hero debe ser el título más importante */
+.hero-section h1 {
+  font-size: clamp(48px, 12vw, 58px);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+  margin: 27px 0 30px;
+}
+
+/* Títulos de las secciones */
+.section-heading h2,
+.about-copy h2,
+.approach-heading h2,
+.contact-layout h2 {
+  font-size: clamp(32px, 8.5vw, 39px);
+  line-height: 1.13;
+  letter-spacing: -0.04em;
+}
+
+/* Título de proyectos */
+.work-heading h2 {
+  font-size: clamp(32px, 8.5vw, 39px);
+}
+   
   .hero-section h1 {
     max-width: 95%;
   }
@@ -1635,6 +1660,55 @@ img {
   .footer-main,
   .footer-main > * {
     min-width: 0;
+  }
+}
+
+/* --------------------------------------------------
+   INTERACCIONES PARA PANTALLAS TÁCTILES
+-------------------------------------------------- */
+
+@media (hover: none) and (pointer: coarse) {
+
+  /* Botones */
+  .button:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(58, 0, 30, 0.12);
+  }
+
+  /* Tarjetas de proyectos */
+  .project-card:active {
+    transform: scale(0.985);
+  }
+
+  .project-card:active .project-visual {
+    box-shadow: var(--shadow-hover);
+  }
+
+  /* Filas de servicios */
+  .service-row:active {
+    background: rgba(255, 255, 255, 0.65);
+  }
+
+  .service-row:active .service-icon {
+    color: white;
+    background: var(--color-primary);
+    transform: rotate(-7deg);
+  }
+
+  .service-row:active .service-arrow {
+    color: white;
+    background: var(--color-primary);
+    transform: translate(2px, -2px);
+  }
+
+  /* Pestañas de la demo interactiva */
+  .demo-tabs button:active {
+    transform: scale(0.96);
+  }
+
+  /* Enlaces */
+  .text-link:active {
+    color: var(--color-primary);
   }
 }
 
