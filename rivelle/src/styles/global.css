@@ -931,6 +931,57 @@ img {
   .footer-navigation {
     grid-template-columns: 1fr 1fr;
   }
+
+   .navbar {
+  position: relative;
+  min-height: 72px;
+}
+
+.brand-wordmark {
+  width: 133px;
+}
+
+.menu-toggle {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.menu-toggle.is-open span:first-child {
+  transform: translateY(3.5px) rotate(45deg);
+}
+
+.menu-toggle.is-open span:last-child {
+  transform: translateY(-3.5px) rotate(-45deg);
+}
+
+.navigation-menu {
+  position: absolute;
+  top: 100%;
+  left: calc(-1 * var(--page-gutter));
+  right: calc(-1 * var(--page-gutter));
+  display: none;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 0;
+  padding: 14px var(--page-gutter) 24px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-blush);
+  box-shadow: 0 12px 20px rgba(58, 0, 30, 0.06);
+}
+
+.navigation-menu.is-open {
+  display: flex;
+}
+
+.navigation-menu a {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 14px;
+}
+
+.navigation-menu .navigation-cta {
+  border-bottom: 0;
+}
 }
 
 /* Respetamos la preferencia del sistema por movimiento reducido. */
