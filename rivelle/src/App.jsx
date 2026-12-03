@@ -1,4 +1,5 @@
-import { useState } from "react";
+
+import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
@@ -18,14 +19,58 @@ export default function App() {
     setIsMenuOpen(false);
   }
 
+  // Activa las animaciones cuando los elementos entran en pantalla.
+  useEffect(() => {
+    const elements = document.querySelectorAll(
+      "main > *:not(:first-child)"
+    );
+
+    // Si el navegador no soporta IntersectionObserver,
+    // mostramos directamente todos los elementos.
+    if (!("IntersectionObserver" in window)) {
+      elements.forEach((element) => {
+        element.classList.add("is-visible");
+      });
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+
+            // Deja de observar el elemento una vez animado.
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -8% 0px",
+      }
+    );
+
+    elements.forEach((element) => {
+      element.classList.add("reveal");
+      observer.observe(element);
+    });
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <>
-      <a className="skip-link" href="#contenido-principal">Saltar al contenido</a>
+      <a className="skip-link" href="#contenido-principal">
+        Saltar al contenido
+      </a>
+
       <Navbar
         isMenuOpen={isMenuOpen}
         setIsMenuOpen={setIsMenuOpen}
         onNavigate={closeMobileMenu}
       />
+
       <main id="contenido-principal">
         <Hero />
         <About />
@@ -35,6 +80,7 @@ export default function App() {
         <Approach />
         <Contact />
       </main>
+
       <Footer />
     </>
   );
