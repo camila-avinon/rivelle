@@ -3,13 +3,6 @@ export default function Hero() {
   return (
     <section className="hero-section" id="inicio">
       <div className="container hero-content">
-        <div className="hero-orbit" aria-hidden="true">
-          <span className="hero-orbit-ring" />
-          <span className="hero-orbit-dot" />
-          <span className="hero-orbit-monogram">R.</span>
-          <span className="hero-orbit-caption">DESIGN · TECHNOLOGY</span>
-        </div>
-
         <p className="eyebrow hero-eyebrow">
           <span className="eyebrow-line" />
           Estudio digital independiente
