@@ -1,8 +1,15 @@
-// Presentación inicial del estudio: prioriza el mensaje y la tipografía.
+// Presentación inicial: el mensaje y una composición gráfica sutil comparten protagonismo.
 export default function Hero() {
   return (
     <section className="hero-section" id="inicio">
       <div className="container hero-content">
+        <div className="hero-orbit" aria-hidden="true">
+          <span className="hero-orbit-ring" />
+          <span className="hero-orbit-dot" />
+          <span className="hero-orbit-monogram">R.</span>
+          <span className="hero-orbit-caption">DESIGN · TECHNOLOGY</span>
+        </div>
+
         <p className="eyebrow hero-eyebrow">
           <span className="eyebrow-line" />
           Estudio digital independiente
@@ -19,20 +26,12 @@ export default function Hero() {
             Creamos experiencias web y soluciones digitales combinando diseño,
             funcionalidad y tecnología.
           </p>
-
           <div className="hero-actions">
             <a className="button button-primary" href="#proyectos">
               Conocé nuestro trabajo <span aria-hidden="true">↗</span>
             </a>
-            <a className="text-link" href="#contacto">
-              Hablemos
-            </a>
+            <a className="text-link" href="#contacto">Hablemos</a>
           </div>
-        </div>
-
-        <div className="hero-index" aria-hidden="true">
-          <span>RIVELLE DIGITAL STUDIO</span>
-          <span>01 — 06</span>
         </div>
       </div>
     </section>

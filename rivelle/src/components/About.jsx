@@ -4,8 +4,8 @@ export default function About() {
     <section className="section section-white" id="estudio">
       <div className="container about-layout">
         <div className="section-label">
-          <span className="section-number">01</span>
           <span className="eyebrow">El estudio</span>
+          <span className="about-label-mark" aria-hidden="true">✳</span>
         </div>
 
         <div className="about-copy">

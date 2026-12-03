@@ -1,23 +1,19 @@
 const navigationLinks = [
   { label: "Estudio", href: "#estudio" },
   { label: "Servicios", href: "#servicios" },
+  { label: "Soluciones", href: "#soluciones" },
   { label: "Proyectos", href: "#proyectos" },
   { label: "Contacto", href: "#contacto" },
 ];
 
-// Navegación principal. El menú móvil se controla desde App.jsx.
+// Navegación principal con menú móvil controlado desde App.jsx.
 export default function Navbar({ isMenuOpen, setIsMenuOpen, onNavigate }) {
   return (
     <header className="site-header">
       <div className="container navbar">
         <a className="brand-link" href="#inicio" aria-label="Rivelle, ir al inicio" onClick={onNavigate}>
-          <img
-            className="brand-wordmark"
-            src="/images/rivelle-wordmark.webp"
-            alt="Rivelle"
-          />
+          <img className="brand-wordmark" src="/images/rivelle-wordmark.webp" alt="Rivelle" />
         </a>
-
         <button
           className={`menu-toggle ${isMenuOpen ? "is-open" : ""}`}
           type="button"
@@ -26,27 +22,13 @@ export default function Navbar({ isMenuOpen, setIsMenuOpen, onNavigate }) {
           aria-controls="navigation-menu"
           onClick={() => setIsMenuOpen((currentValue) => !currentValue)}
         >
-          <span />
-          <span />
+          <span /><span />
         </button>
-
-        <nav
-          id="navigation-menu"
-          className={`navigation-menu ${isMenuOpen ? "is-open" : ""}`}
-          aria-label="Navegación principal"
-        >
+        <nav id="navigation-menu" className={`navigation-menu ${isMenuOpen ? "is-open" : ""}`} aria-label="Navegación principal">
           {navigationLinks.map((navigationLink) => (
-            <a
-              key={navigationLink.href}
-              href={navigationLink.href}
-              onClick={onNavigate}
-            >
-              {navigationLink.label}
-            </a>
+            <a key={navigationLink.href} href={navigationLink.href} onClick={onNavigate}>{navigationLink.label}</a>
           ))}
-          <a className="navigation-cta" href="#contacto" onClick={onNavigate}>
-            Hablemos <span aria-hidden="true">↗</span>
-          </a>
+          <a className="navigation-cta" href="#contacto" onClick={onNavigate}>Hablemos <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
