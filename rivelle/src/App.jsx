@@ -21,45 +21,37 @@ export default function App() {
 
   // Activa las animaciones cuando los elementos entran en pantalla.
   useEffect(() => {
-  const elements = document.querySelectorAll(
-    "main > *:not(:first-child), main .reveal-stagger"
-  );
+    const elements = document.querySelectorAll(
+      "main > *:not(:first-child), main .reveal-stagger"
+    );
 
-  if (!("IntersectionObserver" in window)) {
-    elements.forEach((element) => {
-      element.classList.add("is-visible");
-    });
-    return;
-  }
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
+    if (!("IntersectionObserver" in window)) {
+      elements.forEach((element) => {
+        element.classList.add("is-visible");
       });
-    },
-    {
-      threshold: 0.12,
-      rootMargin: "0px 0px -8% 0px",
-    }
-  );
-
-  elements.forEach((element) => {
-    if (element.matches("main > *:not(:first-child)")) {
-      element.classList.add("reveal");
+      return;
     }
 
-    observer.observe(element);
-  });
-
-  return () => observer.disconnect();
-}, []);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+        rootMargin: "0px 0px -8% 0px",
+      }
+    );
 
     elements.forEach((element) => {
-      element.classList.add("reveal");
+      if (element.matches("main > *:not(:first-child)")) {
+        element.classList.add("reveal");
+      }
+
       observer.observe(element);
     });
 
